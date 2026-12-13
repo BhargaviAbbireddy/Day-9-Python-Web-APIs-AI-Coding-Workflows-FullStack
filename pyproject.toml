@@ -1,0 +1,31 @@
+[project]
+name = "day-9-python-web-apis-ai-workflows"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "manikantapavandonka", email = "manikantapavand02@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.0",
+    "httpx>=0.29.0",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+day-9-python-web-apis-ai-workflows = "day_9_python_web_apis_ai_workflows:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
